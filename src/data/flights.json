@@ -1,0 +1,116 @@
+[
+  {
+    "id": "FL001",
+    "airline": "IndiGo",
+    "from": "DEL",
+    "to": "HYD",
+    "duration": "2h 15m",
+    "stops": 0,
+    "price": 4500,
+    "depart": "06:45",
+    "arrive": "09:00"
+  },
+  {
+    "id": "FL002",
+    "airline": "Air India",
+    "from": "DEL",
+    "to": "HYD",
+    "duration": "2h 25m",
+    "stops": 0,
+    "price": 5200,
+    "depart": "10:20",
+    "arrive": "12:45"
+  },
+  {
+    "id": "FL003",
+    "airline": "Vistara",
+    "from": "DEL",
+    "to": "HYD",
+    "duration": "2h 10m",
+    "stops": 0,
+    "price": 5600,
+    "depart": "15:10",
+    "arrive": "17:20"
+  },
+
+  {
+    "id": "FL004",
+    "airline": "IndiGo",
+    "from": "DEL",
+    "to": "BOM",
+    "duration": "2h 05m",
+    "stops": 0,
+    "price": 3900,
+    "depart": "07:30",
+    "arrive": "09:35"
+  },
+  {
+    "id": "FL005",
+    "airline": "SpiceJet",
+    "from": "DEL",
+    "to": "BOM",
+    "duration": "2h 10m",
+    "stops": 0,
+    "price": 4200,
+    "depart": "18:15",
+    "arrive": "20:25"
+  },
+
+  {
+    "id": "FL006",
+    "airline": "IndiGo",
+    "from": "BOM",
+    "to": "HYD",
+    "duration": "1h 30m",
+    "stops": 0,
+    "price": 2800,
+    "depart": "13:00",
+    "arrive": "14:30"
+  },
+  {
+    "id": "FL007",
+    "airline": "Vistara",
+    "from": "BOM",
+    "to": "DEL",
+    "duration": "2h 05m",
+    "stops": 0,
+    "price": 5100,
+    "depart": "21:00",
+    "arrive": "23:05"
+  },
+
+  {
+    "id": "FL008",
+    "airline": "Air India",
+    "from": "HYD",
+    "to": "BLR",
+    "duration": "1h 00m",
+    "stops": 0,
+    "price": 2500,
+    "depart": "08:10",
+    "arrive": "09:10"
+  },
+  {
+    "id": "FL009",
+    "airline": "IndiGo",
+    "from": "BLR",
+    "to": "DEL",
+    "duration": "2h 40m",
+    "stops": 0,
+    "price": 5400,
+    "depart": "14:20",
+    "arrive": "17:00"
+  },
+
+  {
+    "id": "FL010",
+    "airline": "Vistara",
+    "from": "DEL",
+    "to": "GOA",
+    "duration": "2h 35m",
+    "stops": 0,
+    "price": 6000,
+    "depart": "11:25",
+    "arrive": "14:00"
+  }
+]
